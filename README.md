@@ -4,10 +4,10 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=0EA5E9&center=true&vCenter=true&width=500&lines=Backend+Engineer;System+Design+Enthusiast;Distributed+Systems+Builder;Infrastructure+%26+DevOps+Explorer)](https://git.io/typing-svg)
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-devmittal.me-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white)](https://devmittal.me)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Dev_Mittal-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dev-mittal-892725285/)
-[![GitHub](https://img.shields.io/badge/GitHub-DevMittal09-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DevMittal09)
-[![LeetCode](https://img.shields.io/badge/LeetCode-350%2B_Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white)](https://devmittal.me)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dev-mittal-892725285/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DevMittal09)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com)
 
 </div>
 
@@ -202,9 +202,9 @@ Leading planning and execution of flagship technical events at IIT Palakkad's in
 
 ### 📫 Let's Connect!
 
-[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-devmittal.me-0EA5E9?style=for-the-badge)](https://devmittal.me)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dev-mittal-892725285/)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DevMittal09)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white)](https://devmittal.me)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dev-mittal-892725285/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DevMittal09)
 
 *Always open to collaborating on interesting backend and systems projects!*
 
