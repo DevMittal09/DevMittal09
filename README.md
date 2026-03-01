@@ -34,6 +34,7 @@ class DevMittal:
             "infra": ["Docker", "Kubernetes"],
             "core_cs": ["DSA", "OOP", "DBMS", "System Design"]
         }
+```
 🛠️ Tech Stack
 
 Languages
